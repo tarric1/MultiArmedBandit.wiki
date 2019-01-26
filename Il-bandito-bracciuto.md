@@ -18,7 +18,7 @@ Giochiamo alle slot machine!
 Siamo andati in un casinò retrò, quindi le slot machine sono quelle meccaniche a 3 rulli con 10 simboli ciascuno e con una leva, il braccio, in inglese _arm_, che bisogna tirare per far ruotare i rulli. Si vince quando su tutti rulli compare lo stesso simbolo. Che probabilità abbiamo di vincere?
 
 ![](https:\\github.com\tarric1\MultiArmedBandit\tree\master\img\eq_1.png)
-<img src="..\tree\master\img\eq_1.png" />
+<img src="https:\\github.com\tarric1\MultiArmedBandit\tree\master\img\eq_1.png" />
 
 Un po' bassa, non per nulla le chiamano _macchinette mangia soldi_ ed i nostri amici inglesi le chiamano _bandit_, _armed bandit_ per la precisione, letteralmente _bandito bracciuto_, facendo riferimento alla leva che le aziona.
 
